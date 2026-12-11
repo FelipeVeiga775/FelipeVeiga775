@@ -1,12 +1,21 @@
 # Oi, eu sou o Felipe Veiga 👋
 
-Desenvolvo aplicações em **Java** e uso **Python** para estudar redes de computadores. Dois problemas que já viraram código por aqui são impedir que um barbeiro receba dois agendamentos no mesmo horário e descobrir quais sinais ajudam a identificar uma intrusão na rede.
+Desenvolvo aplicações em **Java** e uso **Python** para estudar redes de computadores. No ICMPMaster, trabalhei com minha equipe em uma pergunta prática: dá para perceber que uma conexão está piorando antes que ela falhe?
 
 [Projetos](#projetos) · [Linguagens](#linguagens) · [Todos os repositórios](https://github.com/FelipeVeiga775?tab=repositories)
 
 ## Projetos
 
 <details open>
+<summary><strong>🌐 ICMPMaster · Preditor de qualidade da rede</strong> · Python · Projeto em equipe</summary>
+
+Um ping de 280 ms pode ser comum em um caminho de rede e sinal de problema em outro. Por isso, comparamos cada medição do **RIPE Atlas** com o histórico daquele caminho. A árvore de decisão usa as mudanças de latência e a perda de pacotes para estimar a condição da conexão cerca de **12 minutos à frente**: **OK**, **RISCO** ou **FALHA**. O dashboard em Streamlit permite explorar as medições e previsões.
+
+[Ver meu fork](https://github.com/FelipeVeiga775/icmpmaster) · [Abrir o repositório da equipe](https://github.com/HenriqueUBC/icmpmaster)
+
+</details>
+
+<details>
 <summary><strong>💈 Gerenciamento de barbearia</strong> · Java</summary>
 
 Um cliente escolhe o serviço, o barbeiro e o horário. A agenda precisa levar em conta quem vai atender e se aquele horário já está ocupado. Separei as regras de agendamento dos menus de cliente, barbeiro e administrador para que cada perfil possa trabalhar com a mesma agenda.
@@ -35,7 +44,7 @@ Usei músicas, playlists e contas gratuitas e premium para praticar orientação
 
 ## Linguagens
 
-**Java é minha linguagem mais utilizada.** Ela representa **68,3%** dos bytes de código identificados pelo GitHub nos meus três repositórios públicos. É a linguagem principal do sistema de barbearia e do aplicativo de streaming.
+**Java é minha linguagem mais utilizada.** Ela representa **68,3%** dos bytes de código identificados pelo GitHub nos meus projetos públicos de código, excluindo forks. É a linguagem principal do sistema de barbearia e do aplicativo de streaming.
 
 | Linguagem | Bytes de código | Onde aparece |
 | --- | ---: | --- |
@@ -44,4 +53,4 @@ Usei músicas, playlists e contas gratuitas e premium para praticar orientação
 | HTML | 18.049 | Página do artigo sobre detecção de intrusões |
 | JavaScript | 507 | Projeto do artigo |
 
-<sub>Levantamento de 11/12/2026 a partir da contagem de bytes por linguagem da API do GitHub.</sub>
+<sub>Levantamento de 11/12/2026 com dados da API do GitHub. O ICMPMaster aparece nos projetos em destaque como colaboração e fica fora da contagem de linguagens.</sub>
